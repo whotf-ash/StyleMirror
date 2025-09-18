@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STYLEMIRROR - AI Virtual Try-On for E-commerce</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .gradient-bg {
+            background-image: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%);
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white/80 backdrop-blur-lg fixed top-0 left-0 right-0 z-50 border-b border-gray-200">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-indigo-600">STYLEMIRROR</a>
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="#features" class="text-gray-600 hover:text-indigo-600 transition duration-300">Features</a>
+                <a href="#ai-try-on" class="text-gray-600 hover:text-indigo-600 transition duration-300">Live Demo</a>
+                <a href="#how-it-works" class="text-gray-600 hover:text-indigo-600 transition duration-300">How It Works</a>
+                <a href="#pricing" class="text-gray-600 hover:text-indigo-600 transition duration-300">Pricing</a>
+                <a href="#contact" class="bg-indigo-600 text-white font-semibold py-2 px-5 rounded-lg hover:bg-indigo-700 transition duration-300 shadow-md">Request a Demo</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden text-gray-700">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#features" class="block py-2 text-gray-600 hover:text-indigo-600">Features</a>
+            <a href="#ai-try-on" class="block py-2 text-gray-600 hover:text-indigo-600">Live Demo</a>
+            <a href="#how-it-works" class="block py-2 text-gray-600 hover:text-indigo-600">How It Works</a>
+            <a href="#pricing" class="block py-2 text-gray-600 hover:text-indigo-600">Pricing</a>
+            <a href="#contact" class="block mt-2 w-full text-center bg-indigo-600 text-white font-semibold py-2 px-5 rounded-lg hover:bg-indigo-700">Request a Demo</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="pt-24 md:pt-32 pb-16 gradient-bg">
+            <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left">
+                    <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">
+                        Stop Guessing. <span class="text-indigo-600">Start Fitting.</span>
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-8 max-w-lg mx-auto md:mx-0">
+                        Drastically reduce returns and boost conversions with our AI-powered virtual try-on solution. Give your customers the confidence to buy, every time.
+                    </p>
+                    <a href="#contact" class="bg-indigo-600 text-white font-bold py-3 px-8 rounded-lg text-lg hover:bg-indigo-700 transition duration-300 shadow-xl inline-block">Book a Free Demo</a>
+                </div>
+                <div>
+                    <img src="https://placehold.co/600x500/e0e7ff/3730a3?text=Virtual+Try-On+Interface" alt="Virtual Try-On demonstration" class="rounded-lg shadow-2xl">
+                </div>
+            </div>
+        </section>
+        
+        <!-- Client Logos Section -->
+        <section class="py-12 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h3 class="text-sm font-semibold text-gray-500 uppercase tracking-widest mb-8">
+                    Trusted by Leading Fashion Retailers
+                </h3>
+                <div class="flex flex-wrap justify-center items-center gap-x-12 gap-y-8">
+                    <img src="https://placehold.co/120x40/f0f0f0/a0a0a0?text=Myntra" alt="Myntra Logo" class="h-8 opacity-60 hover:opacity-100 transition-opacity duration-300">
+                    <img src="https://placehold.co/120x40/f0f0f0/a0a0a0?text=AJIO" alt="AJIO Logo" class="h-8 opacity-60 hover:opacity-100 transition-opacity duration-300">
+                    <img src="https://placehold.co/120x40/f0f0f0/a0a0a0?text=Flipkart" alt="Flipkart Logo" class="h-8 opacity-60 hover:opacity-100 transition-opacity duration-300">
+                    <img src="https://placehold.co/120x40/f0f0f0/a0a0a0?text=Amazon" alt="Amazon Fashion Logo" class="h-8 opacity-60 hover:opacity-100 transition-opacity duration-300">
+                     <img src="https://placehold.co/120x40/f0f0f0/a0a0a0?text=ZARA" alt="Zara Logo" class="h-8 opacity-60 hover:opacity-100 transition-opacity duration-300">
+                </div>
+            </div>
+        </section>
+
+        <!-- The Problem Section -->
+        <section class="py-20 border-t border-gray-100">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">The Billion-Dollar Problem of Returns</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto mb-12">Fashion e-commerce faces a critical challenge: 30-40% of all clothing purchased online is sent back, primarily due to poor fit. This costs you money, disappoints customers, and hurts the environment.</p>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white p-6 rounded-lg shadow-lg border border-gray-100">
+                        <span class="text-4xl">💸</span>
+                        <h3 class="text-xl font-semibold my-2">Lost Revenue</h3>
+                        <p class="text-gray-500">High costs from return shipping, processing, and restocking eat directly into your profits.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg border border-gray-100">
+                        <span class="text-4xl">🙁</span>
+                        <h3 class="text-xl font-semibold my-2">Unhappy Customers</h3>
+                        <p class="text-gray-500">A frustrating return process can damage brand loyalty and reduce lifetime value.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg border border-gray-100">
+                        <span class="text-4xl">🌍</span>
+                        <h3 class="text-xl font-semibold my-2">Environmental Impact</h3>
+                        <p class="text-gray-500">The logistics of returns contribute significantly to carbon emissions and waste.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">The Future of Fashion is Here</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto mt-4">STYLEMIRROR provides a seamless and powerful toolkit to solve the fit problem.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Feature 1 -->
+                    <div class="text-center p-6">
+                        <div class="flex items-center justify-center h-16 w-16 bg-indigo-100 text-indigo-600 rounded-full mx-auto mb-4 text-3xl">
+                            🤖
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">AI-Powered Body Scan</h3>
+                        <p class="text-gray-600">Customers can create an accurate digital avatar in seconds using their device's camera or by entering simple measurements.</p>
+                    </div>
+                    <!-- Feature 2 -->
+                    <div class="text-center p-6">
+                        <div class="flex items-center justify-center h-16 w-16 bg-indigo-100 text-indigo-600 rounded-full mx-auto mb-4 text-3xl">
+                           👕
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Realistic Virtual Try-On</h3>
+                        <p class="text-gray-600">Our advanced rendering engine simulates how different sizes and styles will look on the user's unique body shape.</p>
+                    </div>
+                    <!-- Feature 3 -->
+                    <div class="text-center p-6">
+                        <div class="flex items-center justify-center h-16 w-16 bg-indigo-100 text-indigo-600 rounded-full mx-auto mb-4 text-3xl">
+                            🔌
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Seamless Integration</h3>
+                        <p class="text-gray-600">Integrate STYLEMIRROR into your existing e-commerce platform with just a few lines of code. It's simple, fast, and developer-friendly.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Image Try-On AI Section -->
+        <section id="ai-try-on" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">See It To Believe It</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto mt-4">Got a photo of yourself and an item you love? Upload both and let our AI show you how it looks.</p>
+                </div>
+                <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-8 items-start">
+                    <!-- Inputs -->
+                    <div class="space-y-6">
+                         <!-- User Photo Upload -->
+                         <div>
+                            <label class="block text-lg font-semibold text-gray-800 mb-2">1. Upload Your Photo</label>
+                            <div class="relative border-2 border-dashed border-gray-300 rounded-lg p-4 text-center cursor-pointer hover:border-indigo-500 transition">
+                                <input type="file" id="user-image-input" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer" accept="image/*">
+                                <div class="w-full h-64 bg-gray-100 rounded-lg flex items-center justify-center overflow-hidden">
+                                    <img id="user-image-preview" src="" class="hidden h-full w-full object-cover">
+                                    <div id="user-image-placeholder" class="text-gray-500">
+                                        <svg class="w-12 h-12 mx-auto text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                                        <p class="mt-2">Click to upload or drag & drop</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                         <!-- Garment Photo Upload -->
+                        <div>
+                            <label class="block text-lg font-semibold text-gray-800 mb-2">2. Upload Garment Photo</label>
+                            <div class="relative border-2 border-dashed border-gray-300 rounded-lg p-4 text-center cursor-pointer hover:border-indigo-500 transition">
+                                <input type="file" id="garment-image-input" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer" accept="image/*">
+                                 <div class="w-full h-64 bg-gray-100 rounded-lg flex items-center justify-center overflow-hidden">
+                                    <img id="garment-image-preview" src="" class="hidden h-full w-full object-cover">
+                                    <div id="garment-image-placeholder" class="text-gray-500">
+                                        <svg class="w-12 h-12 mx-auto text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.148-6.445a1.76 1.76 0 01.592-2.15 1.76 1.76 0 012.148-.592l2.823 1.412V5.882zM12 2a1 1 0 011 1v17a1 1 0 11-2 0V3a1 1 0 011-1z"></path></svg>
+                                        <p class="mt-2">Click to upload or drag & drop</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Output & Action -->
+                    <div class="space-y-4">
+                        <label class="block text-lg font-semibold text-gray-800 mb-2">3. Generate Your Look</label>
+                        <button id="generate-btn" class="w-full bg-indigo-600 text-white font-bold py-4 px-8 rounded-lg text-lg hover:bg-indigo-700 transition duration-300 shadow-lg disabled:bg-gray-400 disabled:cursor-not-allowed">
+                           Create My StyleMirror
+                       </button>
+                        <div class="w-full h-[35rem] bg-gray-100 rounded-lg flex items-center justify-center overflow-hidden border border-gray-200 shadow-inner relative">
+                           <div id="loading-spinner" class="hidden absolute animate-spin rounded-full h-16 w-16 border-t-2 border-b-2 border-indigo-500"></div>
+                            <img id="result-image" src="" class="hidden h-full w-full object-cover">
+                           <p id="result-placeholder" class="text-gray-500 text-center px-4">Your generated image will appear here.</p>
+                            <p id="error-message" class="hidden text-red-500 text-center px-4"></p>
+                       </div>
+                   </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section id="how-it-works" class="py-20 bg-gray-50">
+             <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">Simple for You, Magical for Them</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto mt-4">A four-step process to transform your customer experience.</p>
+                </div>
+                <div class="relative">
+                    <!-- The connecting line -->
+                    <div class="hidden md:block absolute top-1/2 left-0 w-full h-0.5 bg-gray-200 -translate-y-1/2"></div>
+                    <div class="grid md:grid-cols-4 gap-8 relative">
+                        <div class="text-center p-4">
+                            <div class="relative flex items-center justify-center h-12 w-12 bg-white border-2 border-indigo-600 text-indigo-600 rounded-full mx-auto mb-4 text-xl font-bold">1</div>
+                            <h3 class="font-semibold mb-1">Integrate SDK</h3>
+                            <p class="text-sm text-gray-500">Easily add our lightweight Javascript SDK to your product pages.</p>
+                        </div>
+                        <div class="text-center p-4">
+                             <div class="relative flex items-center justify-center h-12 w-12 bg-white border-2 border-indigo-600 text-indigo-600 rounded-full mx-auto mb-4 text-xl font-bold">2</div>
+                            <h3 class="font-semibold mb-1">Customer Creates Avatar</h3>
+                            <p class="text-sm text-gray-500">User clicks 'Try It On' and creates their personal fit model.</p>
+                        </div>
+                        <div class="text-center p-4">
+                             <div class="relative flex items-center justify-center h-12 w-12 bg-white border-2 border-indigo-600 text-indigo-600 rounded-full mx-auto mb-4 text-xl font-bold">3</div>
+                            <h3 class="font-semibold mb-1">Instant Virtual Fitting</h3>
+                            <p class="text-sm text-gray-500">They see a realistic preview of the clothing on their avatar.</p>
+                        </div>
+                        <div class="text-center p-4">
+                             <div class="relative flex items-center justify-center h-12 w-12 bg-white border-2 border-indigo-600 text-indigo-600 rounded-full mx-auto mb-4 text-xl font-bold">4</div>
+                            <h3 class="font-semibold mb-1">Reduce Returns</h3>
+                            <p class="text-sm text-gray-500">You see a measurable drop in returns and a rise in conversions.</p>
+                        </div>
+                    </div>
+                </div>
+             </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="py-20">
+            <div class="container mx-auto px-6 text-center">
+                 <h2 class="text-3xl md:text-4xl font-bold mb-4">Simple, Transparent Pricing</h2>
+                 <p class="text-gray-600 max-w-2xl mx-auto mb-10">No setup fees. No monthly retainers. Just a simple, scalable model that grows with you.</p>
+                 <div class="bg-white rounded-xl shadow-2xl p-10 max-w-lg mx-auto border border-gray-200">
+                    <h3 class="text-2xl font-semibold text-gray-500 mb-2">Pay-As-You-Go</h3>
+                    <p class="text-6xl font-extrabold text-indigo-600 my-4">
+                        ₹1<span class="text-xl font-medium text-gray-500">/per trial</span>
+                    </p>
+                    <p class="text-gray-600 mb-6">You only pay for what you use. A 'trial' is one virtual fitting by one customer.</p>
+                    <ul class="text-left space-y-2 mb-8">
+                        <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Volume discounts available</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Detailed analytics dashboard</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Dedicated technical support</li>
+                    </ul>
+                    <a href="#contact" class="w-full bg-indigo-600 text-white font-bold py-3 px-8 rounded-lg text-lg hover:bg-indigo-700 transition duration-300 shadow-lg inline-block">Get Started</a>
+                 </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">Ready to Reduce Your Returns?</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto mt-4">Let's talk. Fill out the form below to schedule a personalized demo and see how STYLEMIRROR can transform your business.</p>
+                </div>
+                <div class="max-w-2xl mx-auto bg-white p-8 rounded-lg shadow-lg border border-gray-100">
+                    <form>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+                                <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500" placeholder="Jane Doe">
+                            </div>
+                            <div>
+                                <label for="company" class="block text-sm font-medium text-gray-700 mb-1">Company Name</label>
+                                <input type="text" id="company" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500" placeholder="Global Fashion Inc.">
+                            </div>
+                        </div>
+                        <div class="mb-6">
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Work Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500" placeholder="jane.doe@example.com">
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500" placeholder="Tell us about your business and your goals..."></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="bg-indigo-600 text-white font-bold py-3 px-10 rounded-lg text-lg hover:bg-indigo-700 transition duration-300 shadow-lg">Send Request</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white">
+        <div class="container mx-auto px-6 py-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <p class="text-xl font-bold">STYLEMIRROR</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-indigo-400">LinkedIn</a>
+                    <a href="#" class="hover:text-indigo-400">Twitter</a>
+                    <a href="#" class="hover:text-indigo-400">Contact</a>
+                </div>
+            </div>
+            <div class="mt-8 border-t border-gray-700 pt-6 text-center text-gray-400 text-sm">
+                <p>&copy; 2025 STYLEMIRROR. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // --- Mobile Menu Script ---
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // --- New AI Image Generation Script ---
+        const userImageInput = document.getElementById('user-image-input');
+        const userImagePreview = document.getElementById('user-image-preview');
+        const userImagePlaceholder = document.getElementById('user-image-placeholder');
+
+        const garmentImageInput = document.getElementById('garment-image-input');
+        const garmentImagePreview = document.getElementById('garment-image-preview');
+        const garmentImagePlaceholder = document.getElementById('garment-image-placeholder');
+
+        const generateBtn = document.getElementById('generate-btn');
+        const loadingSpinner = document.getElementById('loading-spinner');
+        const resultImage = document.getElementById('result-image');
+        const resultPlaceholder = document.getElementById('result-placeholder');
+        const errorMessage = document.getElementById('error-message');
+
+        let userFile = null;
+        let garmentFile = null;
+
+        const handleFileSelect = (input, preview, placeholder, fileVarSetter) => {
+            input.addEventListener('change', (e) => {
+                const file = e.target.files[0];
+                if (file) {
+                    fileVarSetter(file);
+                    const reader = new FileReader();
+                    reader.onload = (event) => {
+                        preview.src = event.target.result;
+                        preview.classList.remove('hidden');
+                        placeholder.classList.add('hidden');
+                    };
+                    reader.readAsDataURL(file);
+                    checkFilesReady();
+                }
+            });
+        };
+
+        handleFileSelect(userImageInput, userImagePreview, userImagePlaceholder, (file) => userFile = file);
+        handleFileSelect(garmentImageInput, garmentImagePreview, garmentImagePlaceholder, (file) => garmentFile = file);
+
+        const checkFilesReady = () => {
+            if (userFile && garmentFile) {
+                generateBtn.disabled = false;
+            } else {
+                generateBtn.disabled = true;
+            }
+        };
+
+        const fileToBase64 = (file) => new Promise((resolve, reject) => {
+            const reader = new FileReader();
+            reader.readAsDataURL(file);
+            reader.onload = () => resolve(reader.result.split(',')[1]);
+            reader.onerror = error => reject(error);
+        });
+
+        generateBtn.addEventListener('click', async () => {
+            if (!userFile || !garmentFile) return;
+
+            // Reset UI
+            loadingSpinner.classList.remove('hidden');
+            resultImage.classList.add('hidden');
+            resultPlaceholder.classList.add('hidden');
+            errorMessage.classList.add('hidden');
+            generateBtn.disabled = true;
+
+            try {
+                const userBase64 = await fileToBase64(userFile);
+                const garmentBase64 = await fileToBase64(garmentFile);
+                
+                // The API key is intentionally left empty. 
+                // In a production environment, Canvas automatically provides it during the fetch call.
+                const apiKey = ""; 
+                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-image-preview:generateContent?key=${apiKey}`;
+
+                const payload = {
+                    contents: [{
+                        parts: [
+                            { text: "Take the clothing item from the second image and realistically place it on the person in the first image. The final image should only show the person wearing the new clothing. Ensure the fit is natural and maintain the original background and person's posture." },
+                            { inlineData: { mimeType: userFile.type, data: userBase64 } },
+                            { inlineData: { mimeType: garmentFile.type, data: garmentBase64 } }
+                        ]
+                    }],
+                    generationConfig: {
+                        responseModalities: ['IMAGE']
+                    },
+                };
+
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!response.ok) {
+                    throw new Error(`API error: ${response.status} ${response.statusText}`);
+                }
+
+                const result = await response.json();
+                const base64Data = result?.candidates?.[0]?.content?.parts?.find(p => p.inlineData)?.inlineData?.data;
+
+                if (!base64Data) {
+                    throw new Error('No image data found in API response.');
+                }
+
+                resultImage.src = `data:image/png;base64,${base64Data}`;
+                resultImage.classList.remove('hidden');
+
+            } catch (error) {
+                console.error("Error generating image:", error);
+                errorMessage.textContent = "Sorry, something went wrong. Please try another image or try again later.";
+                errorMessage.classList.remove('hidden');
+            } finally {
+                loadingSpinner.classList.add('hidden');
+                generateBtn.disabled = false;
+            }
+        });
+
+        // Initial state of the generate button
+        generateBtn.disabled = true;
+
+    </script>
+
+</body>
+</html>
+
